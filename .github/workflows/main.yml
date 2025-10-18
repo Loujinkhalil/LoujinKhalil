@@ -1,0 +1,23 @@
+# 1) Make a project folder and init git
+mkdir agent-workflow && cd agent-workflow
+git init
+git branch -m main
+
+# 2) Add minimal files so the repo isn't empty
+echo "# Agent Workflow" > README.md
+mkdir agents
+cat > agents/MASTER_BRIEF.md <<'EOF'
+(Paste your Master Brief here)
+EOF
+cat > agents/PREPROCESSOR.md <<'EOF'
+(Paste Step 1: PreProcessor instructions here)
+EOF
+
+# 3) Commit
+git add .
+git commit -m "Initial commit: master brief + preprocessor"
+
+# 4) Create a GitHub repo (in GitHub UI) named e.g. agent-workflow
+#    then connect and push:
+git remote add origin https://github.com/<YOUR_USER_OR_ORG>/agent-workflow.git
+git push -u origin main
